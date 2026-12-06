@@ -31,18 +31,30 @@ async function lawAsOnFor(supabase: SupabaseClient, chunkIds: string[]): Promise
 export async function assembleAnswer(supabase: SupabaseClient, answer: ModelAnswer, chunks: RetrievedChunk[]): Promise<Answer> {
   const chunksById = new Map(chunks.map((c) => [c.id, c]));
 
-  const laws: CitedLaw[] = answer.laws.map((law) => {
+  // One card per section (gap G3). A long section is stored as several parts
+  // (chunks), and the model may cite two parts of the same section, or the same
+  // chunk twice. The user thinks in sections, so we merge those into one entry:
+  // the first chunk's ID is kept and the summaries are joined.
+  const lawsBySection = new Map<string, CitedLaw>();
+  for (const law of answer.laws) {
     const chunk = chunksById.get(law.chunkId);
     if (!chunk) throw new Error("assembleAnswer was given a chunkId that was not retrieved");
-    return {
+    const key = `${chunk.actName}|${chunk.section}`;
+    const existing = lawsBySection.get(key);
+    if (existing) {
+      if (!existing.plainSummary.includes(law.plainSummary)) existing.plainSummary += ` ${law.plainSummary}`;
+      continue;
+    }
+    lawsBySection.set(key, {
       chunkId: chunk.id,
       actName: chunk.actName,
       section: chunk.section,
       sectionHeading: chunk.sectionHeading,
       sourceUrl: chunk.sourceUrl,
       plainSummary: law.plainSummary, // the only model-written field
-    };
-  });
+    });
+  }
+  const laws = [...lawsBySection.values()];
 
   // Final safety net: the response must match the contract the app relies on
   // (shared/src/chat.ts). If it doesn't, this throws and the route returns a

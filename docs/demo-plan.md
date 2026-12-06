@@ -77,6 +77,16 @@ Every cited section and every number (50%, 30 days, 8⅓%, ₹100, 20%, twenty p
 | G5 | The user's false premise is repeated before being corrected ("10 lakh"). | D1 | Prompt: "if the question assumes something the law doesn't say, say so first". |
 | G6 | Hindi question → English answer (retrieval worked well). | D2 | Answer in the question's language: a v2 feature, needs a decision. |
 | G7 | A deadline is shown as raw legal text ("…referred to in sub-section (1) arises"). | OT | Prompt: deadlines in plain words, keeping the numbers. |
+| G8 | A condition is applied to the wrong case: the s54(3) "written direction before prosecution" step was described as applying to underpayment. It applies only to other contraventions and record-keeping offences. (D3 got it right.) Also, s27's condition for reducing the bonus was dropped. | B1 (after fixes) | Prompt: "when a rule applies only to some cases, say which"; consider showing the exact sub-section text under each summary. |
+
+### After the fixes (2026-12-06, the same 9 questions re-run, every claim checked against the law text)
+- **G1 fixed:** s26 now says the bonus "must be paid".
+- **G2 fixed:** the s45(6) late-claim proviso, s17(3)/(4) and the s3 exception are now mentioned.
+- **G3 fixed in code:** laws are grouped by section in `assemble.ts`. This run had no duplicate to merge.
+- **G5 fixed:** D1 now starts with "The law provided does not say that you will get 10 lakh compensation…".
+- **G7 fixed:** "within a period of three years".
+- **Still open:** G4 (B2, B3 and B6 have only one next step), G6 and the new G8.
+- **No wrong citation and no invented number.** New sections cited this time (s29, s38, s54, s18(5)) were all checked.
 
 ## Rules for both agents
 - Never invent law: no section numbers, act names or helplines in code, prompts, mocks or tests. Mock data uses obviously fake text such as "Example Act, section X".
