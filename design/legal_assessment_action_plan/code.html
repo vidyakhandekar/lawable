@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lawable - AI Legal Assessment &amp; Action Plan</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2d4cd7",
+            "primary-container": "#4b67f1",
+            "primary-fixed-dim": "#bac3ff",
+            "surface": "#f8f9ff",
+            "surface-canvas": "#f8faff",
+            "surface-card": "#ffffff",
+            "surface-container-low": "#eff4ff",
+            "surface-container": "#e5eeff",
+            "divider-subtle": "#e8eef8",
+            "text-primary": "#0b1c30",
+            "text-secondary": "#475569",
+            "text-muted": "#8290a5",
+            "mint-accent": "#10b981",
+            "mint-light": "#e6f7f2",
+            "mint-border": "#a7f3d0",
+            "soft-peach": "#fff7ed",
+            "soft-lavender": "#f3f0ff",
+            "emergency-red": "#dc2626"
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            display: ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: {
+            DEFAULT: "1rem",
+            "2xl": "1.25rem",
+            "3xl": "1.75rem"
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    body {
+      min-height: max(884px, 100dvh);
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-[#f3f6fc] text-text-primary antialiased flex justify-center min-h-screen">
+<!-- Container fixed to 390px mobile view -->
+<div class="w-full max-w-[390px] min-h-screen bg-[#f8faff] relative flex flex-col pb-36 shadow-xl">
+<!-- 1. Top Bar: Lawable logo + sparkle on left, solid red Emergency Help button on right -->
+<header class="fixed top-0 left-0 w-full max-w-[390px] z-50 flex items-center justify-between px-5 py-3 h-14 bg-white/95 backdrop-blur-md border-b border-divider-subtle mx-auto right-0">
+<div class="flex items-center gap-1.5 font-display font-bold text-[19px] text-primary tracking-tight">
+<span class="material-symbols-outlined text-[20px] text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span>Lawable</span>
+</div>
+<button class="bg-emergency-red hover:bg-red-700 text-white px-3.5 py-1.5 rounded-full text-[12px] font-semibold flex items-center gap-1.5 shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">emergency</span>
+<span>Emergency Help</span>
+</button>
+</header>
+<!-- Main Content Flow -->
+<main class="mt-14 px-4 pt-4 flex flex-col gap-4">
+<!-- 2. AI Answer Header: Soft gradient (lavender to sky blue) + AI Badge + Date & Disclaimer -->
+<section class="rounded-2xl p-4.5 bg-gradient-to-br from-[#ede9fe] via-[#e0ecff] to-[#e8f4fe] border border-blue-100/80 shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<!-- AI Badge -->
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur-sm text-primary text-[11px] font-semibold shadow-xs">
+<span>✨</span>
+<span>AI Legal Assessment</span>
+</span>
+<span class="text-[11px] font-medium text-slate-500">Inquiry Active</span>
+</div>
+<h1 class="text-[16px] font-display font-bold text-text-primary leading-snug">
+          Boundary encroachment on agricultural land in Pune, Maharashtra
+        </h1>
+<!-- Verification & Mandatory Legal Disclaimer -->
+<div class="pt-1.5 flex flex-col gap-1.5 border-t border-blue-200/50">
+<div class="flex items-center gap-1.5 text-slate-700 text-[12px] font-medium">
+<span class="material-symbols-outlined text-[15px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Based on law as of [date]</span>
+</div>
+<div class="flex items-start gap-1.5 text-slate-600 text-[11px] leading-relaxed">
+<span class="material-symbols-outlined text-[14px] text-slate-400 mt-0.5 shrink-0">info</span>
+<span>This is legal information, not legal advice.</span>
+</div>
+</div>
+</section>
+<!-- 3. Careful tone & 4 Core Cards (soft rounded-2xl cards with lots of whitespace) -->
+<div class="flex flex-col gap-3.5">
+<!-- Card 1: 1. Your Situation -->
+<article class="bg-white rounded-2xl p-5 border border-divider-subtle shadow-xs relative">
+<div class="flex items-center gap-2.5 mb-3">
+<div class="w-7 h-7 rounded-full bg-primary/10 text-primary flex items-center justify-center text-[12px] font-bold">
+              1
+            </div>
+<h2 class="text-[16px] font-display font-bold text-text-primary">Your Situation</h2>
+</div>
+<div class="pl-3 border-l-2 border-primary/40">
+<p class="text-[13px] text-text-secondary leading-relaxed font-normal">
+              Unauthorized construction on registered agricultural land may constitute civil encroachment and trespass. Under the Maharashtra Land Revenue Code, you can assert title protection if your ownership mutation is registered. You may seek summary eviction remedies through revenue authorities before filing a civil suit.
+            </p>
+</div>
+</article>
+<!-- Card 2: 2. Laws That Apply (Soft peach/lavender accents) -->
+<article class="bg-white rounded-2xl p-5 border border-divider-subtle shadow-xs">
+<div class="flex items-center gap-2.5 mb-3.5">
+<div class="w-7 h-7 rounded-full bg-primary/10 text-primary flex items-center justify-center text-[12px] font-bold">
+              2
+            </div>
+<h2 class="text-[16px] font-display font-bold text-text-primary">Laws That Apply</h2>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- Provision 1: MLRC (Lavender tint) -->
+<div class="p-3.5 rounded-xl bg-soft-lavender/60 border border-purple-100 flex flex-col gap-1.5">
+<div class="flex items-start justify-between gap-2">
+<span class="text-[13px] font-semibold text-slate-800">Maharashtra Land Revenue Code, 1966</span>
+<a class="shrink-0 inline-flex items-center gap-1 text-[11px] font-semibold text-primary hover:underline" href="#source-mlrc">
+<span>View source</span>
+<span class="text-[12px]">↗</span>
+</a>
+</div>
+<p class="text-[12px] text-slate-600 leading-relaxed">
+                Section 242 empowers Revenue Officers (Tahsildar) to summarily evict any unauthorized person encroaching upon land.
+              </p>
+</div>
+<!-- Provision 2: BNS / IPC (Peach tint) -->
+<div class="p-3.5 rounded-xl bg-soft-peach/70 border border-orange-100 flex flex-col gap-1.5">
+<div class="flex items-start justify-between gap-2">
+<span class="text-[13px] font-semibold text-slate-800">Bharatiya Nyaya Sanhita / IPC Provisions</span>
+<a class="shrink-0 inline-flex items-center gap-1 text-[11px] font-semibold text-primary hover:underline" href="#source-bns">
+<span>View source</span>
+<span class="text-[12px]">↗</span>
+</a>
+</div>
+<p class="text-[12px] text-slate-600 leading-relaxed">
+                Criminal Trespass (BNS Sec 329 / IPC Sec 441) applies if illegal entry is accompanied by intimidation or unlawful intent.
+              </p>
+</div>
+<!-- Provision 3: SRA (Soft Lavender tint) -->
+<div class="p-3.5 rounded-xl bg-soft-lavender/60 border border-purple-100 flex flex-col gap-1.5">
+<div class="flex items-start justify-between gap-2">
+<span class="text-[13px] font-semibold text-slate-800">Specific Relief Act, 1963</span>
+<a class="shrink-0 inline-flex items-center gap-1 text-[11px] font-semibold text-primary hover:underline" href="#source-sra">
+<span>View source</span>
+<span class="text-[12px]">↗</span>
+</a>
+</div>
+<p class="text-[12px] text-slate-600 leading-relaxed">
+                Section 38 enables seeking an injunction against adjacent occupiers to halt ongoing construction pending final boundary survey.
+              </p>
+</div>
+</div>
+</article>
+<!-- Card 3: 3. Your Next Steps (Fresh mint green badges/accents #10b981 / #e6f7f2) -->
+<article class="bg-white rounded-2xl p-5 border border-divider-subtle shadow-xs">
+<div class="flex items-center gap-2.5 mb-3.5">
+<div class="w-7 h-7 rounded-full bg-primary/10 text-primary flex items-center justify-center text-[12px] font-bold">
+              3
+            </div>
+<h2 class="text-[16px] font-display font-bold text-text-primary">Your Next Steps</h2>
+</div>
+<div class="flex flex-col gap-3.5">
+<!-- Step 1 -->
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-mint-accent text-white flex items-center justify-center text-[11px] font-bold shrink-0 mt-0.5 shadow-xs">
+                1
+              </div>
+<div class="flex-1 bg-mint-light/50 border border-mint-border/50 rounded-xl p-3">
+<h3 class="text-[13px] font-semibold text-slate-800">Obtain Digital 7/12 &amp; Mutation Records</h3>
+<p class="text-[12px] text-text-secondary mt-1 leading-relaxed">
+                  You can download your latest digital 7/12 extract and Ferfar (mutation entry) from the official Mahabhulekh portal to verify recorded possession and ownership title.
+                </p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-mint-accent text-white flex items-center justify-center text-[11px] font-bold shrink-0 mt-0.5 shadow-xs">
+                2
+              </div>
+<div class="flex-1 bg-mint-light/50 border border-mint-border/50 rounded-xl p-3">
+<h3 class="text-[13px] font-semibold text-slate-800">Apply for Official Mojani Survey</h3>
+<p class="text-[12px] text-text-secondary mt-1 leading-relaxed">
+                  You can apply for urgent land measurement and boundary demarcation with the Taluka Inspector of Land Records (TILR). The government panchnama serves as authoritative proof.
+                </p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-mint-accent text-white flex items-center justify-center text-[11px] font-bold shrink-0 mt-0.5 shadow-xs">
+                3
+              </div>
+<div class="flex-1 bg-mint-light/50 border border-mint-border/50 rounded-xl p-3">
+<h3 class="text-[13px] font-semibold text-slate-800">Issue Statutory Notice or Complaint to Tahsildar</h3>
+<p class="text-[12px] text-text-secondary mt-1 leading-relaxed">
+                  You may submit a formal complaint before the Tahsildar under the Mamlatdar's Courts Act or issue a statutory legal notice through counsel to restrain further construction.
+                </p>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 4: 4. Getting a Lawyer & Free Legal Aid -->
+<article class="bg-white rounded-2xl p-5 border border-divider-subtle shadow-xs">
+<div class="flex items-center gap-2.5 mb-3">
+<div class="w-7 h-7 rounded-full bg-primary/10 text-primary flex items-center justify-center text-[12px] font-bold">
+              4
+            </div>
+<h2 class="text-[16px] font-display font-bold text-text-primary">Getting a Lawyer &amp; Free Legal Aid</h2>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-low border border-divider-subtle mb-3">
+<h3 class="text-[12px] font-semibold text-primary mb-1">When to Engage Legal Counsel</h3>
+<p class="text-[12px] text-text-secondary leading-relaxed">
+              If filing a civil injunction suit or pursuing damages before district revenue authorities, consulting an advocate experienced in land law is advised. If you meet income criteria, state legal aid schemes provide free legal representation.
+            </p>
+</div>
+<!-- Legal Aid Options -->
+<div class="flex flex-col gap-2">
+<!-- NALSA Call Option -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-[#f8faff] border border-divider-subtle">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-red-50 text-red-600 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[17px]">call</span>
+</div>
+<div>
+<p class="text-[12px] font-semibold text-text-primary">NALSA Free Legal Aid</p>
+<p class="text-[11px] text-text-muted">National toll-free legal helpline</p>
+</div>
+</div>
+<a class="px-3 py-1.5 rounded-full bg-primary text-white font-semibold text-[11px] active:scale-95 transition-all shadow-xs flex items-center gap-1" href="tel:15100">
+<span>15100</span>
+</a>
+</div>
+<!-- SLSA Option -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-[#f8faff] border border-divider-subtle">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-blue-50 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[17px]">account_balance</span>
+</div>
+<div>
+<p class="text-[12px] font-semibold text-text-primary">Maharashtra SLSA</p>
+<p class="text-[11px] text-text-muted">State Legal Services Authority</p>
+</div>
+</div>
+<a class="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-primary font-semibold text-[11px] active:scale-95 transition-all hover:bg-slate-50" href="tel:02222623762">
+                Contact
+              </a>
+</div>
+</div>
+</article>
+</div>
+<!-- 4. Feedback Button -->
+<section class="pt-1">
+<button class="w-full py-2.5 bg-white border border-divider-subtle text-slate-600 rounded-xl text-[13px] font-medium flex items-center justify-center gap-2 shadow-xs hover:bg-slate-50 active:scale-98 transition-all">
+<span class="material-symbols-outlined text-[16px] text-slate-400">thumb_up</span>
+<span>Give feedback</span>
+</button>
+</section>
+</main>
+<!-- Floating Follow-Up Bar above bottom nav -->
+<div class="fixed bottom-16 left-0 w-full max-w-[390px] px-4 py-2.5 bg-white/95 backdrop-blur-md border-t border-divider-subtle z-40 mx-auto right-0">
+<div class="flex items-center gap-2 bg-[#f1f5f9] rounded-full border border-slate-200/80 px-3.5 py-1.5 shadow-inner">
+<span class="material-symbols-outlined text-slate-400 text-[18px]">search</span>
+<input class="w-full bg-transparent text-[13px] text-text-primary placeholder:text-slate-400 focus:outline-none border-none p-0" placeholder="Ask a follow-up question…" type="text"/>
+<button class="w-7 h-7 rounded-full bg-primary text-white flex items-center justify-center shrink-0 active:scale-95 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+</button>
+</div>
+</div>
+<!-- Persistent Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full max-w-[390px] z-50 flex justify-around items-center h-16 px-2 bg-white border-t border-divider-subtle shadow-sm mx-auto right-0">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center text-slate-500 hover:text-primary active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span class="text-[10px] font-medium mt-0.5">Home</span>
+</button>
+<!-- My Chats (Active) -->
+<button class="flex flex-col items-center justify-center text-primary font-semibold active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<span class="text-[10px] font-semibold mt-0.5">My Chats</span>
+</button>
+<!-- Help -->
+<button class="flex flex-col items-center justify-center text-slate-500 hover:text-primary active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">support</span>
+<span class="text-[10px] font-medium mt-0.5">Help</span>
+</button>
+<!-- Profile -->
+<button class="flex flex-col items-center justify-center text-slate-500 hover:text-primary active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="text-[10px] font-medium mt-0.5">Profile</span>
+</button>
+</nav>
+</div>
+</body></html>

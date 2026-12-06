@@ -1,0 +1,19 @@
+[
+  {
+    "id": "code-on-wages-2019",
+    "title": "The Code on Wages, 2019",
+    "act_number": "Act No. 29 of 2019",
+    "doc_type": "act",
+    "areas": ["worker", "corporate"],
+    "state": "central",
+    "file": "raw/worker/aA2019-29.pdf",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf",
+    "catalogue_url": "https://www.indiacode.nic.in/handle/123456789/15793",
+    "publisher": "India Code (Legislative Department, Ministry of Law and Justice)",
+    "sha256": "846f2e2745d8a9bc6a6503ca13fb3b5ee9a6d74f364b8179547739090c54cf7f",
+    "date_downloaded": "2026-11-03",
+    "text_as_on": "2025-11-21",
+    "in_force_note": "Most provisions reported in force from 2025-11-21 (notification S.O. 5322(E), per secondary sources). Not yet checked against the official Gazette.",
+    "last_verified": null
+  }
+]

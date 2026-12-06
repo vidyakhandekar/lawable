@@ -1,0 +1,23 @@
+{
+  "name": "lawable",
+  "private": true,
+  "description": "RAG-based legal help assistant for India (v1: labour, land MH/TS, POSH, corporate employees).",
+  "workspaces": [
+    "shared",
+    "server",
+    "app"
+  ],
+  "engines": {
+    "node": ">=26.13.0"
+  },
+  "scripts": {
+    "server": "npm run dev --workspace server",
+    "app": "npm run start --workspace app",
+    "check:services": "npm run check:services --workspace server",
+    "ingest:parse": "npm run ingest:parse --workspace server",
+    "ingest:embed": "npm run ingest:embed --workspace server",
+    "search": "npm run search --workspace server --",
+    "ask": "npm run ask --workspace server --",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}

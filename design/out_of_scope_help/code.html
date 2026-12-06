@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lawable - Out of Scope Answer</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Plus Jakarta Sans & Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed-variant": "#783200",
+            "on-surface": "#0b1c30",
+            "surface-variant": "#d3e4fe",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "primary-fixed-dim": "#bac3ff",
+            "surface-container": "#e5eeff",
+            "surface-container-low": "#eff4ff",
+            "primary-fixed": "#dee1ff",
+            "outline-variant": "#c5c5d7",
+            "surface": "#f8f9ff",
+            "secondary-container": "#6cf8bb",
+            "secondary": "#006c49",
+            "background": "#f8f9ff",
+            "secondary-fixed-dim": "#4edea3",
+            "on-primary-fixed": "#001159",
+            "on-secondary-fixed-variant": "#005236",
+            "surface-container-highest": "#d3e4fe",
+            "secondary-fixed": "#6ffbbe",
+            "on-tertiary-container": "#fffbff",
+            "primary": "#2d4cd7",
+            "on-primary-fixed-variant": "#0632c2",
+            "tertiary": "#994100",
+            "on-primary-container": "#fffbff",
+            "on-error-container": "#93000a",
+            "surface-tint": "#314fda",
+            "surface-container-high": "#dce9ff",
+            "tertiary-fixed-dim": "#ffb690",
+            "on-background": "#0b1c30",
+            "surface-dim": "#cbdbf5",
+            "primary-container": "#4b67f1",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#f8f9ff",
+            "on-primary": "#ffffff",
+            "outline": "#757686",
+            "inverse-primary": "#bac3ff",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#002113",
+            "inverse-surface": "#213145",
+            "on-error": "#ffffff",
+            "inverse-on-surface": "#eaf1ff",
+            "tertiary-container": "#c05400",
+            "on-tertiary-fixed": "#341100",
+            "on-surface-variant": "#444655",
+            "on-secondary-container": "#00714d",
+            "tertiary-fixed": "#ffdbca"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.75rem",
+            "space-md": "1.25rem",
+            "space-lg": "2rem",
+            "space-xs": "0.375rem",
+            "margin": "3rem",
+            "space-xl": "3rem",
+            "margin-mobile": "1.25rem",
+            "gutter-mobile": "1rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "title-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Inter"],
+            "label-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-xl": ["Plus Jakarta Sans"],
+            "label-md": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-xl-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "title-sm": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-xl-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "title-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .material-symbols-outlined[data-weight="fill"] {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col justify-between selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top App Bar (Shared Component Anchor) -->
+<header class="bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md docked full-width top-0 sticky z-50 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-space-md py-space-xs max-w-screen-md mx-auto">
+<!-- Leading Brand & Sparkle -->
+<a class="text-headline-sm font-headline-sm font-bold text-on-surface dark:text-inverse-on-surface flex items-center gap-1.5 hover:opacity-90 transition-opacity active:scale-[0.98]" href="#">
+<span>Lawable</span>
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary text-headline-sm font-headline-sm" data-icon="auto_awesome" data-weight="fill">auto_awesome</span>
+</a>
+<!-- Trailing Action: Emergency Help Button (Solid Red Accent) -->
+<button class="bg-error text-on-error hover:opacity-90 active:scale-[0.98] transition-all duration-200 px-4 py-1.5 rounded-full flex items-center gap-1.5 shadow-sm text-label-md font-label-md" type="button">
+<span class="material-symbols-outlined text-title-sm font-title-sm" data-icon="emergency">emergency</span>
+<span>Emergency Help</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="w-full max-w-screen-md mx-auto px-space-md pt-space-md pb-36 flex-1 flex flex-col gap-5">
+<!-- User Context / Inquiry Pill Header -->
+<section class="bg-surface-container-lowest rounded-lg p-space-md border border-outline-variant/30 shadow-sm transition-all">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-title-sm font-title-sm" data-icon="gavel">gavel</span>
+</div>
+<div>
+<span class="text-label-sm font-label-sm text-on-surface-variant block">Analyzed Query</span>
+<h1 class="text-title-sm font-title-sm text-on-surface font-semibold">Subject: Mutual Consent Divorce &amp; Custody</h1>
+</div>
+</div>
+<!-- Status Tag: Out of Scope (Apricot / Needs Review Tint) -->
+<div class="self-start sm:self-center inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#ffedd5] text-[#9a3412] border border-[#f97316]/20 text-label-sm font-label-sm shadow-xs flex-shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-[#9a3412]"></span>
+<span>Out of Scope (V1)</span>
+</div>
+</div>
+</section>
+<!-- AI Notice Card: Gentle Warm Peach Highlight with Sparkle Accent -->
+<section class="relative overflow-hidden rounded-lg p-6 bg-gradient-to-br from-[#fff7ed] via-[#ffedd5]/60 to-surface-container-lowest border border-[#ffedd5] shadow-sm">
+<div class="flex items-start gap-4">
+<!-- AI Warm Badge -->
+<div class="w-10 h-10 rounded-full bg-white shadow-xs flex items-center justify-center text-[#c05400] flex-shrink-0 border border-[#ffedd5]">
+<span class="material-symbols-outlined text-headline-sm font-headline-sm" data-icon="auto_awesome" data-weight="fill">auto_awesome</span>
+</div>
+<div class="flex-1 space-y-2">
+<h2 class="text-headline-sm font-headline-sm text-on-surface font-semibold tracking-tight">
+            This area isn't fully covered yet.
+          </h2>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+            Lawable V1 currently specialises in <span class="font-semibold text-on-surface">Worker Issues</span>, <span class="font-semibold text-on-surface">Land Disputes (MH &amp; TS)</span>, <span class="font-semibold text-on-surface">Women at Work (POSH)</span>, and <span class="font-semibold text-on-surface">Corporate Employee rights</span>. Family and criminal litigation will be added in upcoming updates.
+          </p>
+</div>
+</div>
+<!-- Scope tags quick preview -->
+<div class="mt-4 pt-4 border-t border-[#ffedd5]/80 flex flex-wrap items-center gap-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant font-medium mr-1">Supported Domains:</span>
+<span class="text-label-sm font-label-sm bg-white/90 text-on-surface px-2.5 py-1 rounded-full border border-outline-variant/30">Worker Claims</span>
+<span class="text-label-sm font-label-sm bg-white/90 text-on-surface px-2.5 py-1 rounded-full border border-outline-variant/30">Land Titles (MH/TS)</span>
+<span class="text-label-sm font-label-sm bg-white/90 text-on-surface px-2.5 py-1 rounded-full border border-outline-variant/30">POSH Inquiries</span>
+<span class="text-label-sm font-label-sm bg-white/90 text-on-surface px-2.5 py-1 rounded-full border border-outline-variant/30">Employee Rights</span>
+</div>
+</section>
+<!-- General Guidance Card (Soft Lavender / Mint Card Bento Layout) -->
+<section class="rounded-lg p-6 bg-gradient-to-br from-surface-container-low via-surface-container-lowest to-[#e6f7f2]/50 border border-outline-variant/40 shadow-sm space-y-5">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-title-md font-title-md" data-icon="assistant_navigation">assistant_navigation</span>
+<h3 class="text-title-md font-title-md text-on-surface font-semibold">Where to get help right now:</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Family Court Procedures Item -->
+<div class="p-4 bg-surface-container-lowest/90 backdrop-blur-sm rounded-DEFAULT border border-outline-variant/25 shadow-xs flex flex-col justify-between hover:border-primary/40 transition-colors">
+<div class="space-y-1.5">
+<div class="flex items-center gap-2 text-primary font-medium text-label-md font-label-md">
+<span class="material-symbols-outlined text-title-sm font-title-sm" data-icon="account_balance">account_balance</span>
+<span>Court Navigation</span>
+</div>
+<h4 class="text-title-sm font-title-sm text-on-surface font-semibold">Family Court Procedures &amp; Mediation</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              Mutual consent proceedings (under Section 13B / Special Marriage Act) mandate conciliation. Pre-litigation mediation desks in your local district court complex resolve child access &amp; maintenance amicably with nominal court fees.
+            </p>
+</div>
+<div class="mt-3 pt-2">
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-secondary font-medium">
+<span class="material-symbols-outlined text-label-sm font-label-sm" data-icon="check_circle">check_circle</span>
+              Mediation is free &amp; confidential
+            </span>
+</div>
+</div>
+<!-- SLSA Legal Aid Item -->
+<div class="p-4 bg-surface-container-lowest/90 backdrop-blur-sm rounded-DEFAULT border border-outline-variant/25 shadow-xs flex flex-col justify-between hover:border-secondary/40 transition-colors">
+<div class="space-y-1.5">
+<div class="flex items-center gap-2 text-secondary font-medium text-label-md font-label-md">
+<span class="material-symbols-outlined text-title-sm font-title-sm" data-icon="verified_user">verified_user</span>
+<span>State Legal Aid</span>
+</div>
+<h4 class="text-title-sm font-title-sm text-on-surface font-semibold">SLSA Free Legal Aid Criteria</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              State Legal Services Authorities provide free advocate representation for all women, children, custody disputes, and individuals falling within state statutory income brackets under the Legal Services Authorities Act.
+            </p>
+</div>
+<div class="mt-3 pt-2">
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-primary font-medium">
+<span class="material-symbols-outlined text-label-sm font-label-sm" data-icon="info">info</span>
+              Women qualify automatically
+            </span>
+</div>
+</div>
+</div>
+<!-- Direct Action CTA: NALSA Helpline (Large Pill Button) -->
+<div class="pt-2">
+<a class="w-full py-3.5 px-6 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-3 shadow-md group" href="tel:15100">
+<span class="material-symbols-outlined text-title-md font-title-md transition-transform group-hover:scale-110" data-icon="call" data-weight="fill">call</span>
+<span class="text-title-sm font-title-sm font-semibold tracking-wide">Call NALSA Free Legal Aid (15100)</span>
+<span class="material-symbols-outlined text-title-sm font-title-sm opacity-80" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<p class="text-center text-label-sm font-label-sm text-on-surface-variant mt-2">
+          Toll-free national legal helpline • Available 24x7 across all states
+        </p>
+</div>
+</section>
+<!-- Clarification / Disclaimer Pill -->
+<div class="text-center py-1">
+<p class="inline-flex items-center gap-1.5 text-label-md font-label-md text-outline">
+<span class="material-symbols-outlined text-label-md font-label-md" data-icon="shield">shield</span>
+<span>This is legal information, not legal advice.</span>
+</p>
+</div>
+<!-- Follow-up Chat Composer Dock -->
+<div class="bg-surface-container-lowest rounded-full p-1.5 pl-5 border border-outline-variant/40 shadow-md flex items-center gap-2">
+<span class="material-symbols-outlined text-outline" data-icon="chat_bubble_outline">chat_bubble_outline</span>
+<input class="w-full bg-transparent border-0 focus:ring-0 text-on-surface placeholder:text-outline text-body-md font-body-md px-1 py-2 focus:outline-none" placeholder="Describe another problem…" type="text"/>
+<button aria-label="Submit inquiry" class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:opacity-90 active:scale-[0.96] transition-all flex-shrink-0 shadow-sm" type="button">
+<span class="material-symbols-outlined text-title-sm font-title-sm" data-icon="arrow_upward">arrow_upward</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Shared Component Anchor) -->
+<nav class="bg-surface-container-lowest/95 dark:bg-inverse-surface/95 backdrop-blur-md docked full-width bottom-0 fixed z-50 rounded-t-lg shadow-md dark:shadow-none border-0">
+<div class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-space-sm py-space-xs max-w-screen-md mx-auto">
+<!-- Tab 1: Home (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1.5 transition-all duration-200 hover:text-primary dark:hover:text-inverse-primary active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined text-title-md font-title-md" data-icon="home">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">Home</span>
+</a>
+<!-- Tab 2: My Chats (Active Context: Inquiry Response) -->
+<a class="flex flex-col items-center justify-center bg-primary-fixed dark:bg-primary text-on-primary-fixed dark:text-on-primary rounded-full px-4 py-1.5 transition-all duration-200 active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined text-title-md font-title-md" data-icon="chat_bubble" data-weight="fill">chat_bubble</span>
+<span class="text-label-sm font-label-sm mt-0.5 font-semibold">My Chats</span>
+</a>
+<!-- Tab 3: Help (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1.5 transition-all duration-200 hover:text-primary dark:hover:text-inverse-primary active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined text-title-md font-title-md" data-icon="help">help</span>
+<span class="text-label-sm font-label-sm mt-0.5">Help</span>
+</a>
+<!-- Tab 4: Profile (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1.5 transition-all duration-200 hover:text-primary dark:hover:text-inverse-primary active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined text-title-md font-title-md" data-icon="person">person</span>
+<span class="text-label-sm font-label-sm mt-0.5">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

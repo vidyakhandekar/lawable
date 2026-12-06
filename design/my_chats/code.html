@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lawable - My Chats</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed-variant": "#783200",
+            "on-surface": "#0b1c30",
+            "surface-variant": "#d3e4fe",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "primary-fixed-dim": "#bac3ff",
+            "surface-container": "#e5eeff",
+            "surface-container-low": "#eff4ff",
+            "primary-fixed": "#dee1ff",
+            "outline-variant": "#c5c5d7",
+            "surface": "#f8f9ff",
+            "secondary-container": "#6cf8bb",
+            "secondary": "#006c49",
+            "background": "#f8f9ff",
+            "secondary-fixed-dim": "#4edea3",
+            "on-primary-fixed": "#001159",
+            "on-secondary-fixed-variant": "#005236",
+            "surface-container-highest": "#d3e4fe",
+            "secondary-fixed": "#6ffbbe",
+            "on-tertiary-container": "#fffbff",
+            "primary": "#2d4cd7",
+            "on-primary-fixed-variant": "#0632c2",
+            "tertiary": "#994100",
+            "on-primary-container": "#fffbff",
+            "on-error-container": "#93000a",
+            "surface-tint": "#314fda",
+            "surface-container-high": "#dce9ff",
+            "tertiary-fixed-dim": "#ffb690",
+            "on-background": "#0b1c30",
+            "surface-dim": "#cbdbf5",
+            "primary-container": "#4b67f1",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#f8f9ff",
+            "on-primary": "#ffffff",
+            "outline": "#757686",
+            "inverse-primary": "#bac3ff",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#002113",
+            "inverse-surface": "#213145",
+            "on-error": "#ffffff",
+            "inverse-on-surface": "#eaf1ff",
+            "tertiary-container": "#c05400",
+            "on-tertiary-fixed": "#341100",
+            "on-surface-variant": "#444655",
+            "on-secondary-container": "#00714d",
+            "tertiary-fixed": "#ffdbca",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.75rem",
+            "space-md": "1.25rem",
+            "space-lg": "2rem",
+            "space-xs": "0.375rem",
+            "margin": "3rem",
+            "space-xl": "3rem",
+            "margin-mobile": "1.25rem",
+            "gutter-mobile": "1rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "title-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Inter"],
+            "label-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-xl": ["Plus Jakarta Sans"],
+            "label-md": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-xl-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "title-sm": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-xl-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "title-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined';
+      font-weight: normal;
+      font-style: normal;
+      font-size: 20px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-feature-settings: 'liga';
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen pb-32">
+<!-- TopAppBar Component (from JSON) -->
+<header class="bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md docked full-width top-0 sticky z-50 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-space-md py-space-xs max-w-screen-md mx-auto">
+<!-- Brand Logo / Headline -->
+<a class="text-headline-sm font-headline-sm font-bold text-on-surface dark:text-inverse-on-surface flex items-center gap-1.5 hover:opacity-90 transition-opacity" href="#">
+<span class="material-symbols-outlined text-primary text-headline-sm" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span>Lawable</span>
+</a>
+<!-- Emergency Help Trailing Action (Solid Red as requested) -->
+<button class="bg-error text-on-error hover:opacity-90 transition-opacity active:scale-[0.98] transition-transform duration-200 px-space-md py-1.5 rounded-full flex items-center gap-1.5 shadow-sm text-label-md font-label-md font-semibold" type="button">
+<span class="material-symbols-outlined text-sm" data-icon="emergency">emergency</span>
+<span>Emergency Help</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="max-w-screen-md mx-auto px-space-md pt-6 space-y-6">
+<!-- Header Section with subtle lavender aura -->
+<section class="relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-surface-container-lowest via-surface-container-low to-primary-fixed/30 border border-outline-variant/30 shadow-sm">
+<div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h1 class="text-headline-md font-headline-md text-on-surface font-bold tracking-tight">My Consultations</h1>
+<span class="inline-flex items-center justify-center p-1 rounded-full bg-primary-fixed text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="folder_special">folder_special</span>
+</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant">Saved guidance and active inquiries</p>
+</div>
+<!-- Cloud Sync Status Pill -->
+<div class="inline-flex items-center gap-2 bg-surface-container-lowest/80 border border-outline-variant/50 rounded-full px-3.5 py-1.5 shadow-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant font-medium">Sync active • End-to-end encrypted</span>
+<span class="material-symbols-outlined text-outline text-sm" data-icon="lock">lock</span>
+</div>
+</div>
+</section>
+<!-- Segmented Filter Tabs -->
+<div class="flex items-center justify-between gap-2 overflow-x-auto pb-1">
+<div class="inline-flex p-1 bg-surface-container-high rounded-full border border-outline-variant/20 shadow-inner">
+<button class="bg-surface-container-lowest text-primary font-semibold text-label-md font-label-md px-4 py-1.5 rounded-full shadow-sm transition-all duration-200" type="button">
+          All Chats (3)
+        </button>
+<button class="text-on-surface-variant hover:text-on-surface text-label-md font-label-md px-4 py-1.5 rounded-full transition-all duration-200" type="button">
+          Active
+        </button>
+<button class="text-on-surface-variant hover:text-on-surface text-label-md font-label-md px-4 py-1.5 rounded-full transition-all duration-200" type="button">
+          Archived
+        </button>
+</div>
+<!-- Actionable Search/Filter trigger -->
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full bg-surface-container-lowest border border-outline-variant/40 text-on-surface-variant hover:text-primary hover:border-primary-fixed transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-base" data-icon="filter_list">filter_list</span>
+</button>
+</div>
+</div>
+<!-- Chat Cards List -->
+<section class="space-y-4">
+<!-- Card 1: Agricultural Land Boundary Encroachment -->
+<article class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/30 hover:border-primary-fixed hover:shadow-md transition-all duration-200 group relative">
+<div class="flex items-start justify-between gap-4">
+<div class="space-y-2 flex-1">
+<div class="flex flex-wrap items-center gap-2">
+<!-- Mint Chip: Compliant / Verified status styling -->
+<span class="inline-flex items-center gap-1 bg-[#e6f7f2] text-secondary font-semibold text-label-sm font-label-sm px-2.5 py-0.5 rounded-full border border-secondary-container/50">
+<span class="material-symbols-outlined text-xs" data-icon="landscape">landscape</span>
+                Land Issues
+              </span>
+<span class="text-body-sm font-body-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" data-icon="schedule">schedule</span>
+                Today • Pune, MH
+              </span>
+</div>
+<h2 class="text-title-sm font-title-sm text-on-surface group-hover:text-primary transition-colors font-semibold">
+              Agricultural Land Boundary Encroachment
+            </h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant line-clamp-2 leading-relaxed">
+<span class="font-medium text-on-surface">Next step:</span> Obtain 7/12 extract from Mahabhulekh and file demarcation application under Maharashtra Land Revenue Code Section 135.
+            </p>
+</div>
+<!-- Actions -->
+<div class="flex flex-col items-end justify-between self-stretch pl-2">
+<button aria-label="Delete consultation" class="text-outline-variant hover:text-error p-1.5 rounded-full hover:bg-error-container/20 transition-colors" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+</button>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary group-hover:translate-x-0.5 transition-all text-xl" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-surface-container-low flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-secondary flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-xs" data-icon="check_circle">check_circle</span>
+            AI Document review attached
+          </span>
+<span class="text-primary font-medium group-hover:underline">Resume advice</span>
+</div>
+</article>
+<!-- Card 2: Unpaid Gratuity & Withheld PF -->
+<article class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/30 hover:border-primary-fixed hover:shadow-md transition-all duration-200 group relative">
+<div class="flex items-start justify-between gap-4">
+<div class="space-y-2 flex-1">
+<div class="flex flex-wrap items-center gap-2">
+<!-- Lavender-blue Chip -->
+<span class="inline-flex items-center gap-1 bg-primary-fixed text-on-primary-fixed font-semibold text-label-sm font-label-sm px-2.5 py-0.5 rounded-full border border-primary-fixed-dim/60">
+<span class="material-symbols-outlined text-xs" data-icon="badge">badge</span>
+                Worker Issues
+              </span>
+<span class="text-body-sm font-body-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" data-icon="schedule">schedule</span>
+                2 days ago
+              </span>
+</div>
+<h2 class="text-title-sm font-title-sm text-on-surface group-hover:text-primary transition-colors font-semibold">
+              Unpaid Gratuity &amp; Withheld PF
+            </h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant line-clamp-2 leading-relaxed">
+              Form I submitted to Controlling Authority under Payment of Gratuity Act, 1972. Calculation sheet drafted for ₹1,42,000 principal plus 10% statutory interest.
+            </p>
+</div>
+<!-- Actions -->
+<div class="flex flex-col items-end justify-between self-stretch pl-2">
+<button aria-label="Delete consultation" class="text-outline-variant hover:text-error p-1.5 rounded-full hover:bg-error-container/20 transition-colors" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+</button>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary group-hover:translate-x-0.5 transition-all text-xl" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-surface-container-low flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary" data-icon="mail">mail</span>
+            Statutory notice drafted
+          </span>
+<span class="text-primary font-medium group-hover:underline">Resume advice</span>
+</div>
+</article>
+<!-- Card 3: Notice Period Recovery Dispute -->
+<article class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/30 hover:border-primary-fixed hover:shadow-md transition-all duration-200 group relative">
+<div class="flex items-start justify-between gap-4">
+<div class="space-y-2 flex-1">
+<div class="flex flex-wrap items-center gap-2">
+<!-- Peach / Apricot Chip: Needs Review -->
+<span class="inline-flex items-center gap-1 bg-[#ffedd5] text-tertiary font-semibold text-label-sm font-label-sm px-2.5 py-0.5 rounded-full border border-tertiary-fixed-dim/40">
+<span class="material-symbols-outlined text-xs" data-icon="domain">domain</span>
+                Corporate Employee
+              </span>
+<span class="text-body-sm font-body-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" data-icon="schedule">schedule</span>
+                Last week
+              </span>
+</div>
+<h2 class="text-title-sm font-title-sm text-on-surface group-hover:text-primary transition-colors font-semibold">
+              Notice Period Recovery Dispute
+            </h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant line-clamp-2 leading-relaxed">
+              Employment contract clause analysis complete. Clause 8.2 found unenforceable as restraint of trade per Section 27 of Indian Contract Act.
+            </p>
+</div>
+<!-- Actions -->
+<div class="flex flex-col items-end justify-between self-stretch pl-2">
+<button aria-label="Delete consultation" class="text-outline-variant hover:text-error p-1.5 rounded-full hover:bg-error-container/20 transition-colors" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+</button>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary group-hover:translate-x-0.5 transition-all text-xl" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-surface-container-low flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-tertiary flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-xs" data-icon="gavel">gavel</span>
+            Action suggested: Counter reply
+          </span>
+<span class="text-primary font-medium group-hover:underline">Resume advice</span>
+</div>
+</article>
+</section>
+<!-- New Consultation Button (Soft lavender-blue pill button) -->
+<div class="pt-2 flex justify-center">
+<button class="w-full max-w-sm bg-primary-fixed text-primary font-semibold py-3.5 px-6 rounded-full shadow-sm hover:shadow hover:bg-primary hover:text-on-primary active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-2 text-label-lg font-label-lg" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+<span>+ New Legal Inquiry</span>
+<span class="material-symbols-outlined text-sm ml-0.5" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar Component (from JSON) -->
+<!-- Contextual Active Lock: Page is 'My Chats', so 'My Chats' is active -->
+<nav class="bg-surface-container-lowest/95 dark:bg-inverse-surface/95 backdrop-blur-md fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-space-sm py-space-xs max-w-screen-md mx-auto rounded-t-lg shadow-md dark:shadow-none inset-x-0">
+<!-- Home (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1.5 transition-all duration-200 hover:text-primary dark:hover:text-inverse-primary active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">Home</span>
+</a>
+<!-- My Chats (Active: matches destination exactly) -->
+<a class="flex flex-col items-center justify-center bg-primary-fixed dark:bg-primary text-on-primary-fixed dark:text-on-primary rounded-full px-4 py-1.5 transition-all duration-200 active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="chat_bubble" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<span class="text-label-sm font-label-sm mt-0.5 font-semibold">My Chats</span>
+</a>
+<!-- Help (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1.5 transition-all duration-200 hover:text-primary dark:hover:text-inverse-primary active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="help">help</span>
+<span class="text-label-sm font-label-sm mt-0.5">Help</span>
+</a>
+<!-- Profile (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1.5 transition-all duration-200 hover:text-primary dark:hover:text-inverse-primary active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="person">person</span>
+<span class="text-label-sm font-label-sm mt-0.5">Profile</span>
+</a>
+</nav>
+</body></html>

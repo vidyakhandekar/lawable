@@ -1,0 +1,30 @@
+{
+  "name": "@lawable/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env src/index.ts",
+    "start": "tsx --env-file-if-exists=.env src/index.ts",
+    "check:services": "tsx --env-file-if-exists=.env scripts/check-services.ts",
+    "ingest:parse": "tsx scripts/ingest/parse.ts",
+    "ingest:embed": "tsx --env-file-if-exists=.env scripts/ingest/embed.ts",
+    "search": "tsx --env-file-if-exists=.env scripts/search.ts",
+    "ask": "tsx --env-file-if-exists=.env scripts/ask.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "2.32.0",
+    "@lawable/shared": "0.1.0",
+    "@supabase/supabase-js": "2.118.0",
+    "express": "5.3.0",
+    "pdf-parse": "2.4.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "~26.6.6",
+    "tsx": "4.23.15",
+    "typescript": "~6.0.3"
+  }
+}
