@@ -8,8 +8,6 @@ It uses **RAG (Retrieval-Augmented Generation)**: answers are written only from 
 
 **Version 1 scope:** Indian law, English, four areas: worker/labour issues, land issues (Maharashtra and Telangana), women at work (POSH Act), and corporate employee issues.
 
-**Status (in progress):** a working demo slice ([decision 0015](docs/decisions/0015-demo-slice.md)). The Code on Wages, 2019 is ingested (69 sections, 77 chunks, embedded in pgvector). In the app you can ask a question and get a four-part answer whose citations are checked against our database; unrelated questions are refused by a measured relevance threshold. Not built yet: the POSH Act, login, follow-ups, PII screening, hosting. See [docs/plan.md](docs/plan.md) for the build plan and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how it works.
-
 ## Repository
 
 | Folder | What's in it |
