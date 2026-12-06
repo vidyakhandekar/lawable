@@ -86,6 +86,7 @@ Every cited section and every number (50%, 30 days, 8⅓%, ₹100, 20%, twenty p
 - **G5 fixed:** D1 now starts with "The law provided does not say that you will get 10 lakh compensation…".
 - **G7 fixed:** "within a period of three years".
 - **Still open:** G4 (B2, B3 and B6 have only one next step), G6 and the new G8.
+- **G8, prompt rule 12 added (same day):** s27 now keeps its condition ✅. s54 is only partly fixed: one of two runs still blurs which offences the written-direction step (s54(3)) covers. A prompt alone isn't enough here; the next fix is structural (show the exact sub-section text under each summary, or split long sections into sub-section chunks).
 - **No wrong citation and no invented number.** New sections cited this time (s29, s38, s54, s18(5)) were all checked.
 
 ## Rules for both agents
